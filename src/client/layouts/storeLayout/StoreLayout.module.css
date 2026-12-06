@@ -1,0 +1,8 @@
+.headerFixedOffset {
+  margin-top: var(--admin-header-height);
+  padding: 0;
+}
+
+.container {
+  min-height: 55vh;
+}

@@ -1,0 +1,14 @@
+.Link {
+  color: var(--mantine-color-black);
+  text-decoration: none;
+  p {
+    font-weight: 500;
+    transition: all 0.3s ease-out;
+    color: var(--mantine-color-black);
+  }
+}
+.Link:hover {
+  p {
+    color: var(--mantine-color-anchor);
+  }
+}

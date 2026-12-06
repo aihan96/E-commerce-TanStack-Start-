@@ -1,0 +1,40 @@
+.linkItem {
+  position: relative;
+  min-width: rem(200);
+  z-index: 1;
+  svg {
+    color: var(--mantine-color-blue-9);
+  }
+  a {
+    text-decoration: none;
+  }
+}
+
+.linkItem:after {
+  content: "";
+  z-index: 5;
+  height: rem(70);
+  width: 0.1em;
+  position: absolute;
+  left: var(--grid-col-padding);
+  top: 65%;
+  transition: top, opacity;
+  transition-duration: 600ms;
+  transition-timing-function: ease;
+  background: linear-gradient(
+    transparent,
+    var(--mantine-color-blue-9),
+    transparent
+  );
+  opacity: 0;
+}
+
+.linkItem:after {
+  top: 65%;
+  opacity: 0;
+}
+
+.linkItem:hover:after {
+  top: 25%;
+  opacity: 1;
+}

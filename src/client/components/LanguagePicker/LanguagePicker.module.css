@@ -1,0 +1,39 @@
+.control {
+  width: rem(30px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  border-radius: var(--mantine-radius-xl);
+  border: none;
+  transition: background-color 150ms ease;
+  background-color: light-dark(
+    var(--mantine-color-white),
+    var(--mantine-color-dark-6)
+  );
+}
+
+.icon {
+  transition: transform 150ms ease;
+  transform: rotate(0deg);
+
+  [data-expanded] & {
+    transform: rotate(180deg);
+  }
+}
+
+.dropdown {
+  display: flex;
+  flex-direction: column;
+}
+
+.menuItem {
+  display: flex;
+  width: initial;
+}
+
+.menuItem > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,22 @@
+.categoryContainer {
+  position: relative;
+  display: flex;
+  flex: 1 1 100%;
+  .imageWrapper {
+    overflow: hidden;
+    border-radius: var(--mantine-radius-sm);
+    img {
+      transition: all 0.3s ease-in-out;
+      &:hover {
+        transform: scale(1.15);
+      }
+    }
+  }
+  .categoryLink {
+    position: absolute;
+    width: 85%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    bottom: 10%;
+  }
+}

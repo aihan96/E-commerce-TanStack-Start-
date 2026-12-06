@@ -1,0 +1,9 @@
+.deliveryOptionContainer {
+  display: flex;
+  flex: 1 1 100%;
+  .deliveryOption {
+    border-radius: 5px;
+    box-shadow: var(--mantine-shadow-sm);
+    width: 100%;
+  }
+}

@@ -1,0 +1,16 @@
+.LinkWithIcon {
+  svg {
+    transition: all 0.2s ease;
+  }
+  &:hover {
+    svg {
+      transform: translateX(5px);
+    }
+  }
+}
+.linkTextKey {
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  align-self: center;
+}
